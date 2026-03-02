@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Careers - Tisha's Lens Photography</title>
+    <link rel="stylesheet" href="../../styles/careers.css" />
+  </head>
+  <body>
+    <header>
+        <div class="main">
+      <dir class="logo">
+        <img src="../../logo.png">
+      </dir>
+      <nav>
+        <ul class="navbar">
+          <li><a href="/index.html">Home</a></li>
+          <li><a href="/Home/Pages/careers.html" class="active">Careers</a></li>
+          <li><a href="../Pages/profile.html">Our Work</a></li>
+        </ul>
+      </nav>
+    </header>
+    <section>
+      <h1>JOB OFFERS</h1>
+      <ul class="jobs">
+        <li>Photographers</li>
+        <li>Editors</li>
+        <li>Videographers</li>
+        <li>Content Creators</li>
+        <li>A fixer</li>
+      </ul>
+      <div class="reg">Application</div>
+      <form>
+        <div>
+          <label for="fname">First Name</label>
+
+          <input
+            type="text"
+            id="fname"
+            name="firstname"
+            placeholder="Your first name.."
+          />
+        </div>
+        <div>
+          <label for="lname">Last Name</label>
+
+          <input
+            type="text"
+            id="lname"
+            name="lastname"
+            placeholder="Your last name.."
+          />
+        </div><br><br>
+        <div>
+          <label for="exp">Years of Experience</label>
+          <input type="number" id="exp" name="experience" />
+        </div><br><br>
+        <div>
+          <label for="aply">Position Applying For</label>
+          <input type="text" id="aply" name="position" required />
+        </div><br><br>
+        <div>
+          <label for="mail">Email</label>
+          <input
+            type="text"
+            id="mail"
+            name="email"
+            minlength="3"
+            maxlength="25"
+            placeholder="3-60 characters"
+            required
+          />
+        </div><br><br>
+        <div>
+          <label for="num">Phone Number</label>
+          <input type="number" id="num" name="phone" required />
+        </div><br><br>
+        <div>
+          <label for="where">Address</label>
+          <input type="text" id="where" name="address" />
+        </div><br><br>
+        <div>
+          <label for="pay">Expected Pay</label>
+          <input
+            type="number"
+            id="pay"
+            name="pay"
+            minlength="3"
+            maxlength="10"
+            placeholder="3-10characters"
+          />
+        </div><br><br>
+        <div>
+          <label for="cv">Upload Portfolio and CV</label>
+          <input type="file" id="cv" name="portfolio" required />
+        </div><br><br>
+        <div>
+          <label for="photo">Upload Photo</label>
+          <input type="file" id="photo" name="photo" required />
+        </div><br><br>
+        <div>
+          <label>Gender</label>
+          <label
+            ><input type="radio" name="Gender" value="female" />Female</label
+          >
+          <label><input type="radio" name="Gender" value="male" />Male</label>
+        </div><br><br>
+        <div>
+          <button type="submit">Apply</button>
+        </div><br><br>
+      </form>
+      <footer class="panel">
+        <p>&copy;Tisha's Lens 2026</p>
+      </footer>
+    </section>
+  </body>
+</html>
